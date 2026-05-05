@@ -1,0 +1,31 @@
+{
+  "mode": "distance",
+  "returnToStart": true,
+  "locations": [
+    {
+      "name": "MG Road",
+      "latitude": 12.9756,
+      "longitude": 77.6066
+    },
+    {
+      "name": "Electronic City",
+      "latitude": 12.8399,
+      "longitude": 77.677
+    },
+    {
+      "name": "Whitefield",
+      "latitude": 12.9698,
+      "longitude": 77.75
+    },
+    {
+      "name": "Yelahanka",
+      "latitude": 13.1005,
+      "longitude": 77.5963
+    },
+    {
+      "name": "Banashankari",
+      "latitude": 12.925,
+      "longitude": 77.5468
+    }
+  ]
+}
